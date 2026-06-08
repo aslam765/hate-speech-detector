@@ -1,0 +1,8 @@
+flask
+pandas
+nltk
+scikit-learn
+matplotlib
+numpy
+scipy
+joblib
